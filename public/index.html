@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Голосование РОО «МСБС»</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="billiard-background"></div>
+    
+    <div class="container">
+        <header class="header">
+            <div class="logo-container">
+                <div class="logo-placeholder">
+                    <svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="40" cy="40" r="35" fill="#D4AF37" stroke="#1A5D3A" stroke-width="3"/>
+                        <circle cx="40" cy="40" r="30" fill="#1A5D3A"/>
+                        <text x="40" y="50" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#D4AF37" text-anchor="middle">8</text>
+                    </svg>
+                </div>
+            </div>
+            <h1 class="main-title">Голосование Отчетно-выборного Общего собрания<br>РОО «Московский Союз бильярдного спорта»</h1>
+            <p class="subtitle">Просим вас заполнить форму для участия в голосовании.</p>
+        </header>
+
+        <main class="main-content" id="votingForm">
+            <form id="voteForm" class="vote-form">
+                <section class="form-section">
+                    <h2 class="section-title">Анкетные данные участника</h2>
+                    
+                    <div class="form-group">
+                        <label for="lastName" class="form-label">Фамилия <span class="required">*</span></label>
+                        <input type="text" id="lastName" name="lastName" class="form-input" required>
+                        <span class="error-message" id="lastNameError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="firstName" class="form-label">Имя <span class="required">*</span></label>
+                        <input type="text" id="firstName" name="firstName" class="form-input" required>
+                        <span class="error-message" id="firstNameError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="middleName" class="form-label">Отчество</label>
+                        <input type="text" id="middleName" name="middleName" class="form-input">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone" class="form-label">Телефон <span class="required">*</span></label>
+                        <input type="tel" id="phone" name="phone" class="form-input" placeholder="+7 999 123-45-67" required>
+                        <span class="error-message" id="phoneError"></span>
+                    </div>
+
+                    <div class="consent-section">
+                        <p class="consent-text">Заполнением данной анкеты Вы даете свое согласие на сбор информации и обработку персональных данных.</p>
+                        
+                        <div class="form-group checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="consentPD" name="consentPD" class="form-checkbox" required>
+                                <span class="checkbox-custom"></span>
+                                <span class="checkbox-text">Я даю свое согласие на обработку персональных данных <span class="required">*</span></span>
+                            </label>
+                            <span class="error-message" id="consentError"></span>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="form-section questions-section">
+                    <h2 class="section-title">Вопросы голосования</h2>
+
+                    <div class="question-block">
+                        <h3 class="question-title">Вопрос №1. Утверждение редакции устава РОО «МСБС»</h3>
+                        <p class="question-text">Утвердить устав РОО «МСБС» в новой редакции.</p>
+                        
+                        <div class="radio-group">
+                            <label class="radio-label">
+                                <input type="radio" name="q1" value="ДА" class="form-radio" required>
+                                <span class="radio-custom"></span>
+                                <span class="radio-text">ДА</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="q1" value="НЕТ" class="form-radio">
+                                <span class="radio-custom"></span>
+                                <span class="radio-text">НЕТ</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="q1" value="ВОЗДЕРЖИВАЮСЬ" class="form-radio">
+                                <span class="radio-custom"></span>
+                                <span class="radio-text">ВОЗДЕРЖИВАЮСЬ</span>
+                            </label>
+                        </div>
+                        <span class="error-message" id="q1Error"></span>
+                    </div>
+
+                    <div class="question-block">
+                        <h3 class="question-title">Вопрос №2. Выборы членов контрольно-ревизионной комиссии РОО «МСБС» на период до 2029 г.</h3>
+                        <p class="question-text">Утвердить членами контрольно-ревизионной комиссии РОО «МСБС» на период до 2029 г.: Хахву Т.С., Сероштана А.В.</p>
+                        
+                        <div class="radio-group">
+                            <label class="radio-label">
+                                <input type="radio" name="q2" value="ДА" class="form-radio" required>
+                                <span class="radio-custom"></span>
+                                <span class="radio-text">ДА</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="q2" value="НЕТ" class="form-radio">
+                                <span class="radio-custom"></span>
+                                <span class="radio-text">НЕТ</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="q2" value="ВОЗДЕРЖИВАЮСЬ" class="form-radio">
+                                <span class="radio-custom"></span>
+                                <span class="radio-text">ВОЗДЕРЖИВАЮСЬ</span>
+                            </label>
+                        </div>
+                        <span class="error-message" id="q2Error"></span>
+                    </div>
+
+                    <div class="question-block">
+                        <h3 class="question-title">Вопрос №3. Выборы Президента РОО «МСБС» на период до 2029 г.</h3>
+                        <p class="question-text">Утвердить Президентом РОО «МСБС» на период до 2029 г. Иванова Е.Б.</p>
+                        
+                        <div class="radio-group">
+                            <label class="radio-label">
+                                <input type="radio" name="q3" value="ДА" class="form-radio" required>
+                                <span class="radio-custom"></span>
+                                <span class="radio-text">ДА</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="q3" value="НЕТ" class="form-radio">
+                                <span class="radio-custom"></span>
+                                <span class="radio-text">НЕТ</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="q3" value="ВОЗДЕРЖИВАЮСЬ" class="form-radio">
+                                <span class="radio-custom"></span>
+                                <span class="radio-text">ВОЗДЕРЖИВАЮСЬ</span>
+                            </label>
+                        </div>
+                        <span class="error-message" id="q3Error"></span>
+                    </div>
+                </section>
+
+                <div class="form-actions">
+                    <button type="submit" class="submit-button" id="submitButton">
+                        <span class="button-text">Отправить</span>
+                        <span class="spinner" id="spinner"></span>
+                    </button>
+                </div>
+
+                <div class="form-message" id="formMessage"></div>
+            </form>
+        </main>
+
+        <div class="thank-you-screen" id="thankYouScreen">
+            <div class="thank-you-content">
+                <div class="success-icon">
+                    <svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="40" cy="40" r="35" fill="#4CAF50" stroke="#2E7D32" stroke-width="3"/>
+                        <path d="M25 40L35 50L55 30" stroke="white" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <h2 class="thank-you-title">Спасибо, что прошли голосование.</h2>
+                <p class="thank-you-text">Ваш голос успешно зарегистрирован.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
